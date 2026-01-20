@@ -15,7 +15,7 @@ fps = st.sidebar.slider("FPS", 10, 30, 20)
 bg_path = "assets/background.jpg"
 
 if "running" not in st.session_state:
-    st.session_state.running = False
+    st.session_state.running = False 
 
 def stop_flag():
     return not st.session_state.running
