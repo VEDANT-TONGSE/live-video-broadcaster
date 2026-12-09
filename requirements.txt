@@ -3,4 +3,4 @@ opencv-python
 numpy
 pyvirtualcam
 ultralytics
-pillow
+pillow    
